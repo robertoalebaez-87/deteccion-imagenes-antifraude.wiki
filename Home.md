@@ -19,7 +19,7 @@ Plataforma en Python que clasifica imágenes como **reales** o **falsas** (gener
 | Diagrama de arquitectura | [arquitectura.html](https://robertoalebaez-87.github.io/deteccion-imagenes-antifraude/arquitectura.html) |
 | Arquitectura por capas | [docs/arquitectura-plataforma.md](https://github.com/robertoalebaez-87/deteccion-imagenes-antifraude/blob/main/docs/arquitectura-plataforma.md) |
 | Tablero Kanban | [Proyecto Detección Imágenes](https://github.com/users/robertoalebaez-87/projects/2) |
-| API local (Swagger) | [http://127.0.0.1:8000/api/docs](http://127.0.0.1:8000/api/docs) tras `make serve` |
+| API local (Swagger) | `http://127.0.0.1:8000/api/docs` tras `make serve` |
 | Guía de contribución | [CONTRIBUTING.md](https://github.com/robertoalebaez-87/deteccion-imagenes-antifraude/blob/main/CONTRIBUTING.md) |
 | Política de seguridad | [SECURITY.md](https://github.com/robertoalebaez-87/deteccion-imagenes-antifraude/blob/main/SECURITY.md) |
 | Registro de cambios | [CHANGELOG.md](https://github.com/robertoalebaez-87/deteccion-imagenes-antifraude/blob/main/CHANGELOG.md) |

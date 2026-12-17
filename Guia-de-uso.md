@@ -2,7 +2,7 @@
 
 ## Plataforma web
 
-Con `make serve`, la SPA queda disponible en [http://127.0.0.1:8000](http://127.0.0.1:8000). La primera ejecución siembra la cuenta inicial `admin@antifraude.local` / `Antifraude2026!`; cámbiala al ingresar.
+Con `make serve`, la SPA queda disponible en `http://127.0.0.1:8000`. La primera ejecución siembra la cuenta inicial `admin@antifraude.local` / `Antifraude2026!`; cámbiala al ingresar.
 
 Vistas principales:
 
@@ -19,9 +19,9 @@ Vistas principales:
 
 Documentación interactiva con la plataforma levantada:
 
-- Swagger UI: [http://127.0.0.1:8000/api/docs](http://127.0.0.1:8000/api/docs)
-- ReDoc: [http://127.0.0.1:8000/api/redoc](http://127.0.0.1:8000/api/redoc)
-- OpenAPI: [http://127.0.0.1:8000/api/openapi.json](http://127.0.0.1:8000/api/openapi.json)
+- Swagger UI: `http://127.0.0.1:8000/api/docs`
+- ReDoc: `http://127.0.0.1:8000/api/redoc`
+- OpenAPI: `http://127.0.0.1:8000/api/openapi.json`
 
 Endpoints relevantes:
 
